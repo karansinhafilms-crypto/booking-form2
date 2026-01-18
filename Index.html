@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Studios Salon Art</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f4; padding: 20px; }
+        .booking-container { max-width: 500px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #333; margin-bottom: 5px; }
+        p.subtitle { text-align: center; color: #777; font-size: 0.9em; margin-bottom: 25px; }
+        label { display: block; margin-top: 15px; font-weight: bold; color: #555; }
+        input, select, textarea { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+        .btn { background: #000; color: white; border: none; padding: 15px; width: 100%; border-radius: 5px; cursor: pointer; margin-top: 20px; font-size: 16px; font-weight: bold; }
+        .btn:hover { background: #333; }
+    </style>
+</head>
+<body>
+
+<div class="booking-container">
+    <h2>Book an Appointment</h2>
+    <p class="subtitle">Studios Salon Art - Art by Shoaib</p>
+    
+    <form action="https://formspree.io/f/{YOUR_FORM_ID}" method="POST">
+        
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="John Doe" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="_replyto" placeholder="email@example.com" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+
+        <label for="service">Select Service</label>
+        <select id="service" name="service" required>
+            <option value="" disabled selected>Choose a service</option>
+            <option value="Cutting & Styling">Cutting & Styling</option>
+            <option value="Hair Extensions">Hair Extensions</option>
+            <option value="Face Care">Face Care</option>
+            <option value="Other">Other (Mention in notes)</option>
+        </select>
+
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" name="appointment_date" required>
+
+        <label for="time">Preferred Time</label>
+        <input type="time" id="time" name="appointment_time" required>
+
+        <label for="message">Additional Notes</label>
+        <textarea id="message" name="message" rows="4" placeholder="Mention any specific requests..."></textarea>
+
+        <input type="hidden" name="_subject" value="New Appointment Booking - Studios Salon Art">
+
+        <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+</div>
+
+</body>
+</html>
